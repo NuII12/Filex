@@ -38,3 +38,4 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline
 .bar{position:relative;height:16px;background:var(--s2);border:1px solid var(--bd);border-radius:4px;margin:10px 0}.bar i{position:absolute;top:0;bottom:0;background:var(--er);min-width:2px}
 .pv{max-width:100%;max-height:320px;margin:10px 0;border-radius:6px}
 @media(max-width:760px){.two{grid-template-columns:1fr}nav a em{display:none}}
+textarea{width:100%;background:var(--s2);color:var(--tx);border:1px solid var(--bd);border-radius:6px;padding:8px 10px;font:inherit;margin:8px 0}
